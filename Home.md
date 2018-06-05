@@ -1,1 +1,1 @@
-Welcome to the manuals wiki!
+# This page is Front Page by PontaOyabun
